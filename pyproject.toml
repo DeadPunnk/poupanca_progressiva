@@ -12,6 +12,7 @@ dependencies = [
 [tool.flet]
 org = "br.com.poupancaprogressiva"
 product = "Poupança Progressiva"
+build_number = 1
 
 [tool.flet.app]
 module = "poupanca_progressiva"
