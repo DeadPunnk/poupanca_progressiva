@@ -1,0 +1,7 @@
+Versão inicial do Poupança Progressiva:
+• Criação de múltiplos planejamentos em abas (1 a 100, 1 a 200, 1 a 500 ou valor personalizado até 1000).
+• Grade interativa de depósitos com cálculo automático pela fórmula de Progressão Aritmética (PA).
+• Resumo em tempo real com total acumulado, valor restante e barra de progresso.
+• Gráfico de evolução comparando o acumulado real com a meta prevista.
+• Dicas de planejamento para 6 meses (por dia, semana, quinzena ou mês).
+• Armazenamento 100% local e offline.

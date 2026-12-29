@@ -1,0 +1,17 @@
+Poupança Progressiva é um aplicativo gratuito, de código aberto e totalmente offline para ajudar na sua organização financeira, seguindo a lógica de uma progressão aritmética (PA) para facilitar o acompanhamento da sua reserva.
+
+Como funciona a fórmula de Progressão Aritmética (PA)?
+No método, você escolhe um número limite (N) — por exemplo, de 1 a 100, 1 a 200 ou qualquer valor entre 1 e 1000 — onde cada número equivale ao valor em dinheiro que você vai guardar. O total acumulado ao final do desafio é calculado automaticamente pela fórmula da soma de uma PA (atribuída ao matemático Carl Friedrich Gauss):
+
+Soma = n × (n + 1) ÷ 2
+
+A lógica é simples: formando pares entre o menor e o maior número (por exemplo, no desafio de 1 a 200: 1 + 200 = 201, 2 + 199 = 201...), você cria 100 pares que somam R$ 201 cada, totalizando R$ 20.100,00. O mesmo princípio vale para 1 a 100 (R$ 5.050,00) ou 1 a 500 (R$ 125.250,00).
+
+Principais recursos:
+• Múltiplos planejamentos em abas: crie desafios separados para diferentes objetivos (viagem, reserva de emergência, compras, etc.) com atalhos rápidos para 100, 200 e 500.
+• Grade interativa de depósitos: toque nos números para marcá-los como guardados conforme realiza os depósitos, no seu próprio ritmo.
+• Resumo em tempo real: acompanhe o total acumulado, quanto falta guardar, a quantidade de itens marcados e a barra de progresso.
+• Gráfico de evolução: compare visualmente o seu acumulado real (linha verde) com a curva prevista (linha tracejada).
+• Dicas de planejamento (6 meses): veja sugestões práticas de divisão dos depósitos por dia (incluindo a estratégia dos pares de Gauss), por semana, quinzenalmente ou por mês.
+• Privacidade e armazenamento local: todos os seus dados ficam salvos apenas no seu dispositivo, sem anúncios, sem rastreadores e sem necessidade de internet.
+```[cite: 1]

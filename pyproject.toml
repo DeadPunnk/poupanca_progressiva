@@ -1,0 +1,17 @@
+[project]
+name = "poupanca_progressiva"
+version = "0.1.0"
+description = "Aplicativo de poupança progressiva com múltiplos planejamentos"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "flet",
+    "flet-charts",
+]
+
+[tool.flet]
+org = "br.com.poupancaprogressiva"
+product = "Poupança Progressiva"
+
+[tool.flet.app]
+module = "poupanca_progressiva"
