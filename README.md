@@ -82,24 +82,6 @@ O arquivo `.apk` gerado ficará disponível em `build/apk/`.
 
 ---
 
-## Estrutura para F-Droid / Fastlane
-
-Os metadados de publicação (título, descrições, changelog, ícone e capturas de tela) seguem o padrão Fastlane em:
-
-```text
-fastlane/metadata/android/pt-BR/
-├── title.txt
-├── short_description.txt
-├── full_description.txt
-├── changelogs/
-│   └── 1.txt
-└── images/
-    ├── icon.png
-    └── phoneScreenshots/
-```
-
----
-
 ## Licença
 
 Este projeto é distribuído sob a licença **MIT** — veja o arquivo [LICENSE](LICENSE) para mais detalhes.
